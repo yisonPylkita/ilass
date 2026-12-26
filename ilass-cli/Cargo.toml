@@ -26,7 +26,7 @@ subparse = "0.7"
 clap = { version = "4.5", features = ["cargo"] }
 encoding_rs = "0.8"
 failure = "0.1"
-ffmpeg-next = { version = "8.0", default-features = false, features = ["codec", "format", "software-resampling"] }
+ffmpeg-next = { version = "9.1", default-features = false, features = ["codec", "format", "software-resampling"] }
 pbr = "1.1"
 serde = { version = "1.0", features = ["derive", "rc"] }
 serde_json = "1.0"
